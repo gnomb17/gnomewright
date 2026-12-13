@@ -486,6 +486,8 @@
    Photos are named  <prefix>_photo1.jpg, <prefix>_photo2.jpg ...
    STL render:       <prefix>_stl.jpg
    (.png works too.) Missing photos show a "photo pending" slot.
+   If a photo isn't uploaded yet, list only the ones you have
+   instead of a count, e.g. [2] or [1, 3], so no blank slot shows.
    Optional 4th item: filament estimate, e.g. '142 g'
 ---------------------------------------------------------------- */
 var CATALOG = [
@@ -499,9 +501,9 @@ var CATALOG = [
 ];
 var HALLOWEEN = [
   ['Shadowspan Bridge',      'shadowspan_bridge', 2],
-  ['Cauldron Hollow Cabin',  'cauldron_hollow_cabin', 2],
+  ['Cauldron Hollow Cabin',  'cauldron_hollow_cabin', [2]],   /* photo1 not uploaded yet, change back to 2 once it is */
   ['New England Townhouses', 'new_england_townhouses', 2],
-  ['Cobblestone Shopfronts', 'cobblestone_shopfronts', 2],
+  ['Cobblestone Shopfronts', 'cobblestone_shopfronts', [2]],  /* photo1 not uploaded yet, change back to 2 once it is */
   ['Ravenscroft Manor',      'ravenscroft_manor', 2],
   ['Ivywall Brick House',    'ivywall_brick_house', 2],
   ['Willowbrook Farmhouse',  'willowbrook_farmhouse', 2]
@@ -527,7 +529,8 @@ function renderGrid(el, list, code, scale) {
     var name = esc(p[0]), pre = p[1], n = p[2] || 1, fil = p[3];
     var no = code + '-' + String(i + 1).padStart(2, '0');
     var srcs = [];
-    for (var k = 1; k <= n; k++) srcs.push(pre + '_photo' + k + '.jpg');
+    if (Array.isArray(n)) n.forEach(function(k) { srcs.push(pre + '_photo' + k + '.jpg'); });
+    else for (var k = 1; k <= n; k++) srcs.push(pre + '_photo' + k + '.jpg');
     srcs.push(pre + '_stl.jpg');
     var thumbs = srcs.map(function(s, k) {
       var alt = k === srcs.length - 1 ? name + ' STL render' : name + ' photo ' + (k + 1);
