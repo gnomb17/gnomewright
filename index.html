@@ -112,6 +112,11 @@
   .nav-links a { text-decoration: none; color: var(--cream-dim); }
   .nav-links a:hover { color: var(--cream); }
   .nav .btn { padding: 9px 16px; }
+  .nav-links a, .nav .btn { white-space: nowrap; }
+  @media (max-width: 1040px) {
+    .nav-links { display: none; }
+    .nav .btn { margin-left: auto; }
+  }
 
   /* hero */
   .hero { position: relative; overflow: hidden; background:
@@ -205,6 +210,23 @@
   .banner img { object-fit: cover; }
   .note { font-size: 1rem; margin: 0 0 64px; max-width: 70ch; }
 
+  /* pirate ship */
+  .sea { background:
+      radial-gradient(55% 60% at 8% 0%, rgba(201,162,90,.16), transparent 70%),
+      linear-gradient(180deg, #0C1A22 0%, #10232D 100%); color: #E3ECEE; }
+  .sea .label { color: #C9A25A; }
+  .sea .cat-head p { color: #9FB4BA; }
+  .sea .cat-head h2 em { font-style: italic; font-weight: 400; color: #C9A25A; }
+  .sea .shot { background: #18303B; }
+  .sea .shot.missing { background: repeating-linear-gradient(-45deg, transparent 0 9px, rgba(227,236,238,.06) 9px 10px), #18303B; outline-color: rgba(227,236,238,.15); }
+  .sea .shot.missing .ph { color: #9FB4BA; }
+  .sea .shot.missing .ph span { background: #0C1A22; border-color: rgba(227,236,238,.2); }
+  .sea .thumbs button { background: #18303B; border-color: rgba(227,236,238,.2); }
+  .sea .item-head { border-color: rgba(227,236,238,.18); }
+  .sea .item-head .mono { color: #C9A25A; }
+  .sea .spec dt, .sea .spec .soon { color: #8CA3A9; }
+  .grid.solo { grid-template-columns: minmax(0, 760px); }
+
   /* guild + conventions */
   .guild { display: grid; grid-template-columns: 1.2fr .8fr; gap: 72px; }
   .guild h2 { font-size: clamp(2.6rem, 5.4vw, 4.6rem); letter-spacing: -0.03em; }
@@ -290,6 +312,7 @@
       <a href="#workbench">Workbench</a>
       <a href="#projects">Catalog</a>
       <a href="#halloween">Halloween Village</a>
+      <a href="#pirate">Pirate Ship</a>
       <a href="#guild">Guild</a>
       <a href="#findus">Find us</a>
     </nav>
@@ -379,9 +402,21 @@
     </div>
   </section>
 
+  <section id="pirate" class="band sea">
+    <div class="wrap">
+      <p class="label mono">04 &nbsp;Featured build</p>
+      <div class="cat-head">
+        <h2>Pirate <em>Ship</em></h2>
+        <p>The biggest build on the bench so far. A three-masted ship for the D&amp;D table, with a gridded deck sized for minis and timber framing along the hull.</p>
+      </div>
+      <!-- Photos: pirate1.jpg, pirate2.jpg, and the STL render piratestl.jpg -->
+      <div class="grid solo" id="grid-pirate"></div>
+    </div>
+  </section>
+
   <section id="guild" class="band">
     <div class="wrap">
-      <p class="label mono">04 &nbsp;The guild</p>
+      <p class="label mono">05 &nbsp;The guild</p>
       <div class="guild">
         <div>
           <h2>Pull up a chair <em>at the guild.</em></h2>
@@ -405,7 +440,7 @@
 
   <section id="findus" class="band" style="background:var(--forest-2)">
     <div class="wrap">
-      <p class="label mono">05 &nbsp;Find Gnomewright</p>
+      <p class="label mono">06 &nbsp;Find Gnomewright</p>
       <div class="find-head"><h2>Where to find the work</h2></div>
       <div class="rows">
         <div class="row">
@@ -455,6 +490,7 @@
           <li><a href="#workbench">The Workbench</a></li>
           <li><a href="#projects">Catalog</a></li>
           <li><a href="#halloween">Halloween Village</a></li>
+          <li><a href="#pirate">Pirate Ship</a></li>
           <li><a href="#guild">The Guild</a></li>
           <li><a href="#conventions">Conventions</a></li>
           <li><a href="#findus">Find us</a></li>
@@ -486,13 +522,17 @@
    Photos are named  <prefix>_photo1.jpg, <prefix>_photo2.jpg ...
    STL render:       <prefix>_stl.jpg
    (.png works too.) Missing photos show a "photo pending" slot.
+   To change the photo order, list the numbers instead of a count,
+   e.g. [2, 1] shows photo2 first. Full file names work too,
+   e.g. ['pirate1.jpg', 'pirate2.jpg'].
    Optional 4th item: filament estimate, e.g. '142 g'
+   Optional 5th item: STL render file name, if it isn't <prefix>_stl.jpg
 ---------------------------------------------------------------- */
 var CATALOG = [
   ['Underhollow Burrow',    'underhollow_burrow', 2],
   ['UFOopsies',             'ufoopsies', 2],
   ['Swamp Cabin',           'swamp_cabin', 2],
-  ['Mossglen Fae Cottage',  'mossglen_fae_cottage', 2],
+  ['Mossglen Fae Cottage',  'mossglen_fae_cottage', [2, 1]],
   ['Hollowgrain Barn',      'hollowgrain_barn', 2],
   ['Redbrick Hearth House', 'redbrick_hearth_house', 2],
   ['Castle Dice Tower',     'castle_dice_tower', 4]
@@ -505,6 +545,9 @@ var HALLOWEEN = [
   ['Ravenscroft Manor',      'ravenscroft_manor', 2],
   ['Ivywall Brick House',    'ivywall_brick_house', 2],
   ['Willowbrook Farmhouse',  'willowbrook_farmhouse', 2]
+];
+var PIRATE = [
+  ['Pirate Ship', 'pirate', ['pirate1.jpg', 'pirate2.jpg'], null, 'piratestl.jpg']
 ];
 
 /* try .jpg, then .png, then give up */
@@ -527,8 +570,9 @@ function renderGrid(el, list, code, scale) {
     var name = esc(p[0]), pre = p[1], n = p[2] || 1, fil = p[3];
     var no = code + '-' + String(i + 1).padStart(2, '0');
     var srcs = [];
-    for (var k = 1; k <= n; k++) srcs.push(pre + '_photo' + k + '.jpg');
-    srcs.push(pre + '_stl.jpg');
+    if (Array.isArray(n)) n.forEach(function(k) { srcs.push(typeof k === 'number' ? pre + '_photo' + k + '.jpg' : k); });
+    else for (var k = 1; k <= n; k++) srcs.push(pre + '_photo' + k + '.jpg');
+    srcs.push(p[4] || pre + '_stl.jpg');
     var thumbs = srcs.map(function(s, k) {
       var alt = k === srcs.length - 1 ? name + ' STL render' : name + ' photo ' + (k + 1);
       return '<button type="button" aria-label="Show ' + alt + '" aria-pressed="' + (k === 0) + '" data-src="' + s + '">' +
@@ -558,6 +602,7 @@ function renderGrid(el, list, code, scale) {
 }
 renderGrid(document.getElementById('grid-main'), CATALOG, 'GW', '¼″');
 renderGrid(document.getElementById('grid-halloween'), HALLOWEEN, 'HV', '⅛″');
+renderGrid(document.getElementById('grid-pirate'), PIRATE, 'PS', '¼″');
 
 /* hero treeline, drawn once with a fixed seed so it never changes */
 (function() {
