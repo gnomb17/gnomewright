@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gnomewright | Hand Painted Tabletop Terrain and Printable STL Files</title>
-<meta name="description" content="Gnomewright designs, 3D prints, and hand paints tabletop terrain for D&amp;D and wargaming. Join the guild on Discord.">
+<title>Gnomewright | Original Tabletop Terrain</title>
+<meta name="description" content="Original tabletop terrain for D&amp;D and wargaming, designed and 3D printed by one gnome. Most pieces are available unpainted, with a select few sold fully painted. Join the guild on Discord.">
 <meta name="theme-color" content="#0F1B15">
 <link rel="canonical" href="https://gnomewright.com/">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Gnomewright">
-<meta property="og:title" content="Gnomewright | Hand Painted Tabletop Terrain">
+<meta property="og:title" content="Gnomewright | Original Tabletop Terrain">
 <meta property="og:description" content="Terrain and tiny worlds for wargamers, book nook builders, and collectors. Designed, printed, and painted by one gnome.">
 <meta property="og:url" content="https://gnomewright.com/">
 <meta property="og:image" content="https://gnomewright.com/og-image.jpg">
@@ -19,7 +19,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Gnomewright logo, a gnome painting a ruined stone tower">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Gnomewright | Hand Painted Tabletop Terrain">
+<meta name="twitter:title" content="Gnomewright | Original Tabletop Terrain">
 <meta name="twitter:description" content="Designed, printed, and painted by one gnome.">
 <meta name="twitter:image" content="https://gnomewright.com/og-image.jpg">
 <script type="application/ld+json">
@@ -29,9 +29,8 @@
   "name": "Gnomewright",
   "url": "https://gnomewright.com/",
   "logo": "https://gnomewright.com/logo.png",
-  "description": "Gnomewright designs, 3D prints, and hand paints tabletop terrain and miniatures, and offers printable STL files.",
+  "description": "Original tabletop terrain and miniatures, designed and 3D printed by one gnome. Most pieces are available unpainted, with a select few sold fully painted.",
   "sameAs": [
-    "https://gnomewright.etsy.com",
     "https://www.facebook.com/share/1EmSV5TRPx/",
     "https://www.instagram.com/gnomewright/",
     "https://www.tiktok.com/@gnomewright",
@@ -114,7 +113,7 @@
   .nav-links a:hover { color: var(--cream); }
   .nav .btn { padding: 9px 16px; }
   .nav-links a, .nav .btn { white-space: nowrap; }
-  @media (max-width: 1040px) {
+  @media (max-width: 1130px) {
     .nav-links { display: none; }
     .nav .btn { margin-left: auto; }
   }
@@ -153,7 +152,8 @@
   .process h3 { font-size: 1.55rem; margin: 10px 0 8px; }
   .process p { color: var(--cream-dim); font-size: 1.02rem; margin: 0; }
   .follow { margin-top: 72px; font-size: 1.1rem; color: var(--cream-dim); }
-  .follow a { color: var(--cream); text-decoration-color: var(--rust); text-underline-offset: 4px; }
+  .follow a { color: var(--cream); text-decoration: none; }
+  .follow a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
   /* catalog (paper) */
   .paper { background: var(--paper); color: var(--ink); }
@@ -161,7 +161,8 @@
   .cat-head { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: end; margin-bottom: 56px; }
   .cat-head h2 { font-size: clamp(2.6rem, 5.4vw, 4.6rem); letter-spacing: -0.03em; }
   .cat-head p { font-size: 1.15rem; color: var(--ink-soft); margin: 0; max-width: 46ch; }
-  .fine { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-top: 1px solid var(--rule-ink); border-bottom: 1px solid var(--rule-ink); margin-bottom: 64px; }
+  .paper .cat-head h2 em { font-style: italic; font-weight: 400; color: var(--rust); }
+  .fine { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--rule-ink); border-bottom: 1px solid var(--rule-ink); margin-bottom: 64px; }
   .fine div { padding: 18px 22px 18px 0; font-size: .95rem; color: var(--ink-soft); line-height: 1.45; }
   .fine div + div { padding-left: 22px; border-left: 1px solid var(--rule-ink); }
   .fine .mono { display: block; color: var(--ink); margin-bottom: 6px; }
@@ -188,6 +189,9 @@
   .spec dt { font-family: var(--f-mono); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); padding-top: 4px; }
   .spec dd { margin: 0; }
   .spec .soon { color: var(--ink-soft); font-style: italic; }
+  .cap { margin: 14px 0 0; font-size: 1.02rem; line-height: 1.5; color: var(--ink-soft); }
+  .dusk .cap { color: #B3A8C4; }
+  .sea .cap { color: #9FB4BA; }
   .item.next { border: 1px dashed rgba(26,31,26,.35); display: flex; flex-direction: column; justify-content: center; padding: 36px; min-height: 280px; }
   .item.next h3 { font-style: italic; font-weight: 400; margin: 10px 0; }
   .item.next p { color: var(--ink-soft); margin: 0; font-size: 1rem; }
@@ -210,6 +214,13 @@
   .banner { aspect-ratio: 3 / 1; margin-bottom: 20px; }
   .banner img { object-fit: cover; }
   .note { font-size: 1rem; margin: 0 0 64px; max-width: 70ch; }
+
+  /* castle con flag, inside the hero */
+  .con-flag { display: block; max-width: 34rem; margin-top: 32px; padding: 20px 24px 22px; background: var(--rust); color: #1A0F08; text-decoration: none; border-radius: 2px; transition: background .15s; }
+  .con-flag:hover { background: var(--rust-hi); }
+  .con-flag .mono { display: block; margin-bottom: 10px; }
+  .con-flag strong { display: block; font-family: var(--f-display); font-weight: 800; font-size: clamp(2rem, 4vw, 3.1rem); line-height: .98; letter-spacing: -0.035em; }
+  .con-flag .when { display: block; margin-top: 10px; font-family: var(--f-display); font-weight: 700; font-size: clamp(1.1rem, 1.9vw, 1.35rem); line-height: 1.25; }
 
   /* pirate ship */
   .sea { background:
@@ -235,22 +246,37 @@
   .ship-facts { margin-top: 30px; padding-top: 18px; border-top: 1px solid rgba(227,236,238,.18); }
   .ship-facts dd { color: #E3ECEE; }
 
-  /* guild + conventions */
-  .guild { display: grid; grid-template-columns: 1.2fr .8fr; gap: 72px; }
+  /* guild */
+  .guild { display: grid; grid-template-columns: 1.2fr .8fr; gap: 72px; align-items: start; }
   .guild h2 { font-size: clamp(2.6rem, 5.4vw, 4.6rem); letter-spacing: -0.03em; }
   .guild h2 em { font-style: italic; font-weight: 400; color: var(--rust-hi); }
-  .guild .pitch { font-size: 1.3rem; line-height: 1.5; color: #D6D2C2; margin: 26px 0 34px; max-width: 40ch; }
-  .cons { border-left: 1px solid var(--rule); padding-left: 48px; }
-  .cons h3 { font-size: 1.8rem; margin: 6px 0 14px; }
-  .cons p { color: var(--cream-dim); font-size: 1.05rem; }
-  .cons .mono { color: var(--moss); }
-  .field { display: block; width: 100%; margin: 0 0 10px; padding: 13px 14px; background: transparent; color: var(--cream);
-    border: 1px solid var(--rule); border-radius: 2px; font: inherit; font-size: 1.02rem; }
-  .field::placeholder { color: #7F8B7A; }
+  .guild .pitch { font-size: 1.3rem; line-height: 1.5; color: #D6D2C2; margin: 8px 0 34px; max-width: 40ch; }
+
+  /* conventions: recommend a show */
+  .conv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: start; }
+  .conv-copy h2 { font-size: clamp(2.6rem, 5.4vw, 4.6rem); letter-spacing: -0.03em; }
+  .conv-copy h2 em { font-style: italic; font-weight: 400; color: var(--rust); }
+  .conv-copy p { color: var(--ink-soft); font-size: 1.1rem; max-width: 46ch; }
+  .conv-copy .conv-lede { color: var(--ink); font-size: 1.3rem; line-height: 1.5; font-weight: 500; margin: 28px 0 18px; }
+  .conv-help { margin: 0 0 22px; padding: 0; list-style: none; border-top: 1px solid var(--rule-ink); max-width: 46ch; }
+  .conv-help li { padding: 11px 0; border-bottom: 1px solid var(--rule-ink); color: var(--ink-soft); font-size: 1.02rem; }
+  .conv-help b { color: var(--ink); font-weight: 600; }
+  .conv-copy .conv-fine { font-size: .98rem; }
+  .conv-form { background: rgba(255,255,255,.55); border: 1px solid var(--rule-ink); padding: 36px; }
+  .conv-form h3 { font-size: 1.9rem; margin-bottom: 22px; }
+  .conv-form label { display: block; margin: 0 0 6px; font-family: var(--f-mono); font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); }
+  .conv-form label i { font-style: normal; text-transform: none; letter-spacing: 0; }
+  .conv-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+  .conv-form .btn { width: 100%; justify-content: center; }
+  .conv-form small { display: block; margin-top: 14px; color: var(--ink-soft); font-size: .95rem; line-height: 1.45; }
+  .conv-form small a { color: var(--ink); }
+  .field { display: block; width: 100%; margin: 0 0 20px; padding: 13px 14px; background: #fff; color: var(--ink);
+    border: 1px solid var(--rule-ink); border-radius: 2px; font: inherit; font-size: 1.02rem; }
+  .field::placeholder { color: #8A8F82; }
   .field:focus { outline: none; border-color: var(--rust); }
   textarea.field { resize: vertical; }
-  .form-error { display: none; color: #F2A07A; font-size: .95rem; margin: 0 0 10px; }
-  .cons small { display: block; margin-top: 14px; color: var(--cream-dim); font-size: .95rem; }
+  .form-error { display: none; color: #B23A18; font-size: .95rem; margin: -8px 0 14px; }
+  .form-note { display: none; margin-top: 14px; font-size: .98rem; color: var(--ink); background: var(--paper-2); padding: 12px 14px; }
 
   /* find us */
   .find-head h2 { font-size: clamp(2.2rem, 4.2vw, 3.4rem); margin-bottom: 40px; }
@@ -273,7 +299,13 @@
   .foot ul a { text-decoration: none; font-size: 1rem; }
   .foot ul a:hover { color: var(--cream); text-decoration: underline; }
   .foot .btn { padding: 9px 14px; margin-top: 6px; }
-  .foot-bottom { margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--rule); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+  .notices { margin-top: 56px; padding-top: 30px; border-top: 1px solid var(--rule); }
+  .notices h4 { margin: 0 0 20px; color: var(--cream); }
+  .notice-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px 48px; }
+  .notice-grid p { margin: 0; font-size: .95rem; line-height: 1.5; color: var(--cream-dim); }
+  .notice-grid b { color: var(--cream); font-weight: 600; }
+  .foot-bottom span:first-child { color: var(--cream); }
+  .foot-bottom { margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--rule); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
 
   @media (max-width: 980px) {
     .grid { grid-template-columns: repeat(2, 1fr); }
@@ -284,8 +316,8 @@
     .fine { grid-template-columns: repeat(2, 1fr); }
     .fine div:nth-child(3) { padding-left: 0; border-left: 0; }
     .fine div:nth-child(n+3) { border-top: 1px solid var(--rule-ink); }
-    .guild { grid-template-columns: 1fr; gap: 56px; }
-    .cons { border-left: 0; padding-left: 0; border-top: 1px solid var(--rule); padding-top: 40px; }
+    .guild { grid-template-columns: 1fr; gap: 28px; }
+    .conv-grid { grid-template-columns: 1fr; gap: 48px; }
   }
   @media (max-width: 820px) {
     .wrap { padding: 0 22px; }
@@ -294,8 +326,14 @@
     .hero { padding-top: 48px; }
     .hero-grid, .about, .cat-head { grid-template-columns: 1fr; gap: 32px; }
     .hero-logo { order: -1; justify-self: start; width: min(240px, 62%); }
+    .hero-text { display: flex; flex-direction: column; }
+    .hero-text .con-flag { order: -1; margin: 0 0 30px; max-width: none; }
+    .hero-text .hero-actions { align-self: flex-start; }
     .band { padding: 80px 0; }
     .row { grid-template-columns: 1fr; gap: 10px; }
+    .conv-row { grid-template-columns: 1fr; }
+    .conv-form { padding: 26px 22px; }
+    .notice-grid { grid-template-columns: 1fr; }
     .foot { grid-template-columns: 1fr 1fr; }
     .foot > div:first-child { grid-column: 1 / -1; }
     .pines { height: 110px; }
@@ -323,18 +361,24 @@
       <a href="#projects">Catalog</a>
       <a href="#halloween">Halloween Village</a>
       <a href="#guild">Guild</a>
+      <a href="#conventions">Conventions</a>
       <a href="#findus">Find us</a>
     </nav>
-    <a href="https://gnomewright.etsy.com" class="btn btn-solid" target="_blank" rel="noopener">Etsy shop</a>
+    <a href="#guild" class="btn btn-solid">Join the guild</a>
   </div>
 </header>
 
 <section class="hero" id="top">
   <div class="wrap hero-grid">
-    <div>
+    <div class="hero-text">
       <p class="kick mono">Tabletop terrain &middot; Book nooks &middot; Tiny worlds</p>
       <h1>Built small.<br><em>Played big.</em></h1>
       <p class="lede">Terrain and miniatures for wargamers, book nook builders, and collectors. <strong>Designed, printed, and painted by one gnome</strong> in the north woods.</p>
+      <a href="#conventions" class="con-flag" aria-label="Convention news: we're coming to Castle Con, starting Friday, January 29, 2027, in Rochester, Minnesota">
+        <span class="mono">Convention news</span>
+        <strong>We're coming to Castle Con.</strong>
+        <span class="when">Starting Friday, January 29, 2027, in Rochester, Minnesota.</span>
+      </a>
       <div class="hero-actions">
         <a href="#projects" class="btn btn-solid">See the catalog <span class="arr">&rarr;</span></a>
         <a href="#guild" class="btn btn-line">Join the guild</a>
@@ -348,8 +392,8 @@
 <div class="strip">
   <div class="wrap mono">
     <span><b>Fusion 360</b> &rarr; <b>Blender</b> &rarr; <b>Printer</b> &rarr; <b>Brush</b></span>
-    <span>Catalog at roughly <b>&frac14;&Prime;</b> scale</span>
-    <span>Halloween Village at roughly <b>&frac18;&Prime;</b></span>
+    <span>Most pieces <b>unpainted</b>, ready for your brush</span>
+    <span>A select few sold <b>fully painted</b></span>
   </div>
 </div>
 
@@ -357,22 +401,21 @@
 
   <section id="pirate" class="band sea">
     <div class="wrap">
-      <p class="label mono">01 &nbsp;New on the bench</p>
+      <p class="label mono">01 &nbsp;Newest build</p>
       <div class="cat-head">
         <h2>Pirate <em>Ship</em></h2>
-        <p>The biggest build on the bench so far, and the newest. A three-masted ship for the D&amp;D table, built in levels that stack, lift off, and play.</p>
+        <p>The biggest build we've made so far, and the newest. A three-masted ship for the D&amp;D table, built in levels that stack, lift off, and play.</p>
       </div>
       <!-- Photos: pirate1.jpg, pirate2.jpg, and the STL render piratestl.jpg -->
       <div class="ship">
         <div class="grid solo" id="grid-pirate"></div>
         <div class="ship-notes">
           <p class="ship-lede">Three masts with sails, a gun deck lined with cannons, and a mermaid figurehead out front. It was designed and printed start to finish in the workshop, and it's pictured here straight off the printer, before any paint.</p>
-          <p>This ship is made to be played, not just looked at. Every level stacks and lifts off, so a party can fight their way from the hold, up through the gun deck, to the main deck. The decks carry a 25.5 mm grid sized for standard miniatures, so each square is a 5 ft square at the table, and stairs climb to the raised poop deck at the stern.</p>
+          <p>This ship is made to be played, not just looked at. Every level stacks and lifts off, so a party can fight their way from the hold, up through the gun deck, to the main deck. The decks are gridded for miniatures, and stairs climb to the raised poop deck at the stern.</p>
           <p>The hull is lofted in Fusion 360 and wrapped in exposed Tudor-style timber framing, with arched windows along its sides. The mermaid figurehead was sculpted in Blender, and the stern lanterns print as separate pieces that fit on at the end. A crow's nest tops the main mast, and kraken tentacles curl up around the hull in the photos.</p>
           <dl class="spec ship-facts">
             <dt>Masts</dt><dd>Three, with sails and a crow's nest on the main mast</dd>
             <dt>Levels</dt><dd>Hold, gun deck, main deck, and a raised poop deck. Every level lifts off.</dd>
-            <dt>Grid</dt><dd>25.5 mm squares, sized for standard miniatures</dd>
             <dt>Hull</dt><dd>Exposed Tudor-style timber framing and arched windows</dd>
             <dt>Extras</dt><dd>Mermaid figurehead, stern lanterns, kraken tentacles</dd>
           </dl>
@@ -387,8 +430,8 @@
       <div class="about">
         <h2>One printer, a pile of paint, and <em>too many ideas</em> for one tabletop.</h2>
         <div class="body">
-          <p>That's how Gnomewright started, and it's still how it runs. It's a solo workshop in the north woods, so every piece that leaves the shop was designed, printed, and painted by the same set of hands. Not a warehouse, not a print farm.</p>
-          <p>We're just getting started. The plan is a full catalog of printable designs and a real community of builders trading ideas, tricks, and encouragement along the way.</p>
+          <p>That's how Gnomewright started, and it's still how it runs. It's a solo workshop in the north woods, so every piece that leaves the shop was designed and printed by the same set of hands, and every painted one was finished by them too. Not a warehouse, not a print farm.</p>
+          <p>We're just getting started. The plan is a full catalog of original terrain, most of it available unpainted for your own brush, and a real community of builders trading ideas, tricks, and encouragement along the way.</p>
         </div>
       </div>
 
@@ -397,7 +440,7 @@
           <li><span class="mono">Step 01</span><h3>Design</h3><p>Walls, ruins, and dungeon tiles start as hard geometry in Fusion 360.</p></li>
           <li><span class="mono">Step 02</span><h3>Weather</h3><p>Then into Blender for cracks, moss, and the look of a wall that survived a siege.</p></li>
           <li><span class="mono">Step 03</span><h3>Print</h3><p>Printed here in the workshop, one layer at a time.</p></li>
-          <li><span class="mono">Step 04</span><h3>Paint</h3><p>Finished by hand, so no two pieces come out the same.</p></li>
+          <li><span class="mono">Step 04</span><h3>Paint</h3><p>Our display pieces and a select few for sale are painted by hand, so no two come out the same.</p></li>
         </ol>
       </div>
 
@@ -409,14 +452,13 @@
     <div class="wrap">
       <p class="label mono">03 &nbsp;Catalog</p>
       <div class="cat-head">
-        <h2>On the bench</h2>
-        <p>Original terrain, each offered two ways: a printable STL file and a finished, hand painted piece. Nothing here is for sale yet. Painted pieces will reach Etsy in stages, and the STL files are headed to Thangs.</p>
+        <h2>Tip-Top <em>Terrain Pieces</em></h2>
+        <p>Original terrain, designed and printed in the workshop and gnome approved down to the tip of the hat. Pieces will be for sale in person at conventions. Most will be available unpainted, and only a select few will be sold fully painted.</p>
       </div>
       <div class="fine">
-        <div><span class="mono">Scale</span>Roughly &frac14;&Prime;. A guide for size and comparison, not an exact measurement.</div>
+        <div><span class="mono">Unpainted</span>Most pieces will be available unpainted, ready for your own brush. Photos often show painted display pieces.</div>
+        <div><span class="mono">Painted</span>Only a select few will be sold fully painted. Each one is painted by hand, so no two are alike.</div>
         <div><span class="mono">Prints</span>May vary slightly from the photos, with small marks that are a normal part of 3D printing.</div>
-        <div><span class="mono">Paint</span>Every finished piece is painted by hand, so each one is one of a kind.</div>
-        <div><span class="mono">Files</span>STLs will be test printed before they go up on Thangs.</div>
       </div>
       <div class="grid" id="grid-main"></div>
       <noscript><p>Turn on JavaScript to see the catalog.</p></noscript>
@@ -432,7 +474,7 @@
       </div>
       <!-- Banner photo of the whole shelf display. File name: halloween_banner.jpg -->
       <figure class="shot banner"><img loading="lazy" src="halloween_banner.jpg" alt="The full Halloween Village display" onerror="gwImg(this)"><figcaption class="ph mono"><span>Village photo pending</span></figcaption></figure>
-      <p class="note">Built at roughly &frac18;&Prime; scale, smaller than the rest of the catalog so the whole village fits together. The same printing and painting notes apply.</p>
+      <p class="note">Built small so the whole village fits together on one shelf. The same printing and painting notes apply.</p>
       <div class="grid" id="grid-halloween"></div>
     </div>
   </section>
@@ -441,40 +483,62 @@
     <div class="wrap">
       <p class="label mono">05 &nbsp;The guild</p>
       <div class="guild">
+        <h2>Pull up a chair <em>at the guild.</em></h2>
         <div>
-          <h2>Pull up a chair <em>at the guild.</em></h2>
           <p class="pitch">Somewhere between a tavern and a workshop. A Discord full of terrain builders, painters, and dungeon masters trading work in progress shots, arguing over print settings, and losing whole evenings to just one more tile.</p>
           <a href="https://discord.gg/sgGanAFED" class="btn btn-solid" target="_blank" rel="noopener">Join on Discord <span class="arr">&rarr;</span></a>
         </div>
-        <div class="cons" id="conventions">
-          <span class="mono">Conventions</span>
-          <h3>See it in person</h3>
-          <p>A full vendor booth is planned for 2027, and dates will go up here as they're confirmed. Want to see the work before then? <a href="mailto:gnomewright.contact@gmail.com">Get in touch</a>.</p>
-          <p style="margin-top:28px;color:var(--cream)">Know a show we should check out?</p>
-          <input type="text" id="con-name" class="field" placeholder="Convention name and location" aria-label="Convention name and location">
-          <textarea id="con-details" class="field" rows="3" placeholder="Dates, why it's a good fit, anything else" aria-label="Details about the convention"></textarea>
-          <p id="con-status" class="form-error" role="alert">Add a convention name first.</p>
-          <button class="btn btn-line" onclick="sendConRecommendation()">Send recommendation</button>
-          <small>Or browse shows on <a href="https://fancons.com/" target="_blank" rel="noopener">fancons.com</a>.</small>
+      </div>
+    </div>
+  </section>
+
+  <section id="conventions" class="band paper">
+    <div class="wrap">
+      <p class="label mono">06 &nbsp;Conventions</p>
+      <div class="conv-grid">
+        <div class="conv-copy">
+          <h2>Where should the gnome <em>set up next?</em></h2>
+          <p class="conv-lede">We're coming to Castle Con in Rochester, Minnesota, starting Friday, January 29, 2027. And we're looking for more shows to apply to.</p>
+          <p>Know a convention with a vendor hall or an artist alley that would suit tabletop terrain? Tell us about it. The best tips come from people who go.</p>
+          <ul class="conv-help">
+            <li><b>The show.</b> Its name, the city, and the dates if you know them.</li>
+            <li><b>The crowd.</b> Do gamers, painters, and dungeon masters turn up?</li>
+            <li><b>How to apply.</b> A link to vendor or artist alley info is a big help.</li>
+          </ul>
+          <p class="conv-fine">Suggestions help us decide where to apply. They aren't a promise to attend, and a show goes up on this site only once it's confirmed. You can also browse shows on <a href="https://fancons.com/" target="_blank" rel="noopener">fancons.com</a>.</p>
         </div>
+        <form class="conv-form" id="con-form" onsubmit="return sendConRecommendation(event)" novalidate>
+          <h3>Recommend a convention</h3>
+          <label for="con-name">Convention name</label>
+          <input type="text" id="con-name" class="field" autocomplete="off">
+          <p id="con-status" class="form-error" role="alert">Add a convention name first.</p>
+          <div class="conv-row">
+            <div><label for="con-city">City and state</label><input type="text" id="con-city" class="field" autocomplete="off"></div>
+            <div><label for="con-dates">Dates <i>(if you know)</i></label><input type="text" id="con-dates" class="field" autocomplete="off"></div>
+          </div>
+          <label for="con-link">Website or vendor info <i>(optional)</i></label>
+          <input type="text" id="con-link" class="field" autocomplete="off">
+          <label for="con-details">Why it's a good fit</label>
+          <textarea id="con-details" class="field" rows="4"></textarea>
+          <label for="con-from">Your name <i>(optional)</i></label>
+          <input type="text" id="con-from" class="field" autocomplete="name">
+          <button type="submit" class="btn btn-solid">Send my suggestion <span class="arr">&rarr;</span></button>
+          <p id="con-sent" class="form-note" role="status">Your email app should open with this filled in. Just press send. If nothing opens, write to gnomewright.contact@gmail.com.</p>
+          <small>This opens an email to us in your mail app. Prefer Discord? Drop the suggestion in the <a href="https://discord.gg/sgGanAFED" target="_blank" rel="noopener">guild</a>.</small>
+        </form>
       </div>
     </div>
   </section>
 
   <section id="findus" class="band" style="background:var(--forest-2)">
     <div class="wrap">
-      <p class="label mono">06 &nbsp;Find Gnomewright</p>
+      <p class="label mono">07 &nbsp;Find Gnomewright</p>
       <div class="find-head"><h2>Where to find the work</h2></div>
       <div class="rows">
         <div class="row">
-          <h3>Etsy</h3>
-          <p>Finished, hand painted terrain and miniatures, shipped ready for the table.</p>
-          <a href="https://gnomewright.etsy.com" class="btn btn-solid" target="_blank" rel="noopener">Visit shop <span class="arr">&rarr;</span></a>
-        </div>
-        <div class="row">
-          <h3>Thangs</h3>
-          <p>Test printed STL files for builders who'd rather run their own printer.</p>
-          <span class="tag mono">In progress</span>
+          <h3>In person</h3>
+          <p>Castle Con in Rochester, Minnesota, starting Friday, January 29, 2027. More shows will be added as they're confirmed.</p>
+          <a href="#conventions" class="btn btn-solid">Details <span class="arr">&rarr;</span></a>
         </div>
         <div class="row">
           <h3>Ko-fi</h3>
@@ -504,7 +568,7 @@
     <div class="foot">
       <div>
         <a href="#top" class="brand">Gnomewright</a>
-        <p>Handcrafted tabletop terrain, miniatures, and printable designs, made in the north woods.</p>
+        <p>Original tabletop terrain, made in the north woods.</p>
         <button type="button" class="btn btn-line" id="share-btn" onclick="shareSite()">Share this site</button>
       </div>
       <div>
@@ -517,12 +581,12 @@
           <li><a href="#guild">The Guild</a></li>
           <li><a href="#conventions">Conventions</a></li>
           <li><a href="#findus">Find us</a></li>
+          <li><a href="#notices">Notices</a></li>
         </ul>
       </div>
       <div>
         <h4 class="mono">Elsewhere</h4>
         <ul>
-          <li><a href="https://gnomewright.etsy.com" target="_blank" rel="noopener">Etsy shop</a></li>
           <li><a href="https://www.instagram.com/gnomewright/" target="_blank" rel="noopener">Instagram</a></li>
           <li><a href="https://www.tiktok.com/@gnomewright" target="_blank" rel="noopener">TikTok</a></li>
           <li><a href="https://www.facebook.com/share/1EmSV5TRPx/" target="_blank" rel="noopener">Facebook</a></li>
@@ -531,8 +595,21 @@
         </ul>
       </div>
     </div>
+    <div class="notices" id="notices">
+      <h4 class="mono">Good to know</h4>
+      <div class="notice-grid">
+        <p><b>Unpainted and painted.</b> Most pieces will be available unpainted. Only a select few will be sold fully painted. Photos often show painted display pieces, so unless a piece is sold as painted, it comes unpainted.</p>
+        <p><b>Painted pieces vary.</b> Painted pieces are done by hand, so color and brushwork will differ from piece to piece and from the photos.</p>
+        <p><b>3D printed.</b> Every piece is 3D printed. Layer lines and small marks are normal, and prints may vary slightly from the photos.</p>
+        <p><b>Not a toy.</b> Terrain and miniatures are collectibles and game pieces. They have small parts and are not for children under 14.</p>
+        <p><b>No digital files.</b> Gnomewright doesn't currently sell or share STL files or any other digital files.</p>
+        <p><b>Shows and stock.</b> Convention plans can change, and a show is listed here only once it's confirmed. Stock is limited, and not every piece shown will be at every show.</p>
+        <p><b>Independent workshop.</b> Gnomewright is not affiliated with, endorsed by, or sponsored by any game publisher or game system. Dungeons &amp; Dragons and D&amp;D are trademarks of Wizards of the Coast LLC. All other names belong to their owners.</p>
+        <p><b>Copyright.</b> All designs, models, photos, and text on this site are the original work of Gnomewright. Please don't copy, print, resell, or republish them without written permission.</p>
+      </div>
+    </div>
     <div class="foot-bottom mono">
-      <span>&copy; 2026 Gnomewright. All terrain hand forged.</span>
+      <span>&copy; 2026 Gnomewright. Original Tabletop Terrain. All rights reserved.</span>
       <span>Built one print at a time.</span>
     </div>
   </div>
@@ -540,44 +617,60 @@
 
 <script>
 /* ---------------------------------------------------------------
-   CATALOG. To add a project, add one line.
-   [ name, file prefix, number of photos ]
-   Photos are named  <prefix>_photo1.jpg, <prefix>_photo2.jpg ...
-   STL render:       <prefix>_stl.jpg
+   CATALOG. To add a project, add one entry.
+   [ name, file prefix, photos, caption, STL render, options ]
+   photos:  a number (2 = <prefix>_photo1.jpg and <prefix>_photo2.jpg),
+            or a list of numbers [2, 1] to set the order,
+            or a list of full file names ['inn1.jpg', 'inn2.jpg'].
+   caption: the short line shown under the name.
+   STL render: file name, or null for <prefix>_stl.jpg, or false for none.
+   options: { wait: true } keeps the card hidden until its photos are uploaded.
    (.png works too.)
    If a photo is missing or broken, the card skips it and shows the
    next one that works. A card with nothing that works is hidden, so
    there are never blank boxes or broken-image icons.
-   To change the photo order, list the numbers instead of a count,
-   e.g. [2, 1] shows photo2 first. Full file names work too,
-   e.g. ['pirate1.jpg', 'pirate2.jpg'].
-   Optional 4th item: filament estimate, e.g. '142 g'
-   Optional 5th item: STL render file name, if it isn't <prefix>_stl.jpg
-   Optional 6th item: { scale: 'text', wait: true }
-     scale: text for the Scale line (false shows "To come")
-     wait:  keep the card hidden until its photos are uploaded
 ---------------------------------------------------------------- */
 var CATALOG = [
-  ['Underhollow Burrow',    'underhollow_burrow', 2],
-  ['UFOopsies',             'ufoopsies', 2],
-  ['Swamp Cabin',           'swamp_cabin', 2],
-  ['Mossglen Fae Cottage',  'mossglen_fae_cottage', [2, 1]],
-  ['Hollowgrain Barn',      'hollowgrain_barn', 2],
-  ['Redbrick Hearth House', 'redbrick_hearth_house', 2],
-  ['Castle Dice Tower',     'castle_dice_tower', 4],
-  ['Windmill',              'windmill', ['windmill1.jpg', 'windmill2.jpg', 'windmillunpainted.jpg'], null, 'windmillstl.jpg', { scale: false, wait: true }]
+  ['The Inn', 'inn', ['inn1.jpg', 'inn2.jpg', 'inn3.jpg'],
+    "Timber framing, a bay window leaning out over the street, and a blue tiled roof above two arched doors. There's always room at the inn.", false, { wait: true }],
+  ['Windmill', 'windmill', ['windmill1.jpg', 'windmill2.jpg', 'windmillunpainted.jpg'],
+    "A windmill for the edge of town, built to stand watch over the fields.", 'windmillstl.jpg', { wait: true }],
+  ['Dice Chest', 'dicechest', ['dicechest1.jpg', 'dicechest2.jpg', 'dicechestunpainted.jpg'],
+    "A treasure chest dice vault, a place to stash your set between sessions. It pairs with the Castle Dice Tower.", 'dicecheststl.jpg', { wait: true }],
+  ['Underhollow Burrow', 'underhollow_burrow', 2,
+    "Round door, round windows, and a chimney poking out of the moss. Whoever lives here would like you to knock first."],
+  ['UFOopsies', 'ufoopsies', 2,
+    "A burrow with an unexpected visitor. The saucer came down on the roof, and the alien seems to be taking it well."],
+  ['Swamp Cabin', 'swamp_cabin', 2,
+    "A log cabin up on stilts, with a green metal roof, a full woodpile, and a porch made for watching the water."],
+  ['Mossglen Fae Cottage', 'mossglen_fae_cottage', [2, 1],
+    "Tall, narrow, and a little crooked, with a roofline shaped like a pine tree and a pink arched door at the bottom."],
+  ['Hollowgrain Barn', 'hollowgrain_barn', 2,
+    "A weathered barn with a metal roof, sliding doors, and a cupola on top. It looks like it has seen a lot of harvests."],
+  ['Redbrick Hearth House', 'redbrick_hearth_house', 2,
+    "Brick walls, a red clay tile roof, and a steep center gable. The kind of house that always has a fire going."],
+  ['Castle Dice Tower', 'castle_dice_tower', 4,
+    "Dice go in at the top, spiral down the staircase inside, and land in the courtyard tray at the foot of the tower."]
 ];
 var HALLOWEEN = [
-  ['Shadowspan Bridge',      'shadowspan_bridge', 2],
-  ['Cauldron Hollow Cabin',  'cauldron_hollow_cabin', 2],
-  ['New England Townhouses', 'new_england_townhouses', 2],
-  ['Cobblestone Shopfronts', 'cobblestone_shopfronts', 2],
-  ['Ravenscroft Manor',      'ravenscroft_manor', 2],
-  ['Ivywall Brick House',    'ivywall_brick_house', 2],
-  ['Willowbrook Farmhouse',  'willowbrook_farmhouse', 2]
+  ['Shadowspan Bridge', 'shadowspan_bridge', 2,
+    "A dark arched bridge with crooked railings, for crossing whatever is underneath. Best not to look down."],
+  ['Cauldron Hollow Cabin', 'cauldron_hollow_cabin', ['cauldron_hollow_cabin_photo2.jpg'],
+    "A half-timbered cabin with a crooked brick chimney, tucked away at the edge of the village. Something is usually brewing.", false],
+  ['New England Townhouses', 'new_england_townhouses', 2,
+    "Three row houses in brick red, blue, and yellow, each with its own bay window and a dark front door."],
+  ['Cobblestone Shopfronts', 'cobblestone_shopfronts', 2,
+    "The Halloween Book Store and the Coffee Shop, side by side, open late and always a little too quiet."],
+  ['Ravenscroft Manor', 'ravenscroft_manor', 2,
+    "A pale two-story manor with gabled roofs and a wide front porch. It looks quiet until dark."],
+  ['Ivywall Brick House', 'ivywall_brick_house', 2,
+    "Red brick, white trim, and arched windows under a steep dark roof, with enough attic windows to make you wonder who is up there."],
+  ['Willowbrook Farmhouse', 'willowbrook_farmhouse', 2,
+    "A cream farmhouse with a wide porch and a red tile roof, at the quiet end of the village road."]
 ];
 var PIRATE = [
-  ['Pirate Ship', 'pirate', ['pirate1.jpg', 'pirate2.jpg'], null, 'piratestl.jpg', { scale: '1 ft = about 5 mm' }]
+  ['Pirate Ship', 'pirate', ['pirate1.jpg', 'pirate2.jpg'],
+    "Still unpainted, straight off the printer. Every deck lifts off, so you can reach the crew below.", 'piratestl.jpg']
 ];
 
 /* A picture that fails to load: try .png, then drop it and move to the
@@ -634,30 +727,26 @@ function revealWhenReady(el) {
   });
 }
 
-function renderGrid(el, list, code, scale) {
+function renderGrid(el, list, code) {
   el.dataset.code = code;
   var html = list.map(function(p) {
-    var name = esc(p[0]), pre = p[1], n = p[2] || 1, fil = p[3], opt = p[5] || {};
+    var name = esc(p[0]), pre = p[1], n = p[2] || 1, cap = p[3], opt = p[5] || {};
     var srcs = [];
     if (Array.isArray(n)) n.forEach(function(k) { srcs.push(typeof k === 'number' ? pre + '_photo' + k + '.jpg' : k); });
     else for (var k = 1; k <= n; k++) srcs.push(pre + '_photo' + k + '.jpg');
-    srcs.push(p[4] || pre + '_stl.jpg');
-    var thumbs = srcs.map(function(s, k) {
-      var alt = k === srcs.length - 1 ? name + ' STL render' : /unpainted/i.test(s) ? name + ' unpainted print' : name + ' photo ' + (k + 1);
+    var hasStl = p[4] !== false;
+    if (hasStl) srcs.push(p[4] || pre + '_stl.jpg');
+    var thumbs = srcs.length < 2 ? '' : '<div class="thumbs">' + srcs.map(function(s, k) {
+      var alt = hasStl && k === srcs.length - 1 ? name + ' STL render' : /unpainted/i.test(s) ? name + ' unpainted print' : name + ' photo ' + (k + 1);
       return '<button type="button" aria-label="Show ' + alt + '" aria-pressed="' + (k === 0) + '" data-src="' + s + '">' +
              '<img loading="lazy" src="' + s + '" alt="" onerror="gwImg(this)"></button>';
-    }).join('');
-    var scaleRow = opt.scale === false ? '<dd class="soon">To come</dd>' : '<dd>' + (typeof opt.scale === 'string' ? esc(opt.scale) : '~' + scale) + '</dd>';
+    }).join('') + '</div>';
     return '<article class="item"' + (opt.wait ? ' hidden data-wait="1"' : '') + ' data-srcs="' + esc(srcs.join('|')) + '">' +
       '<figure class="shot"><img loading="lazy" src="' + srcs[0] + '" data-list="' + esc(srcs.join('|')) + '" alt="' + name + '" onerror="gwImg(this)"></figure>' +
-      '<div class="thumbs">' + thumbs + '</div>' +
+      thumbs +
       '<div class="item-head"><span class="mono"></span><h3>' + name + '</h3></div>' +
-      '<dl class="spec">' +
-        '<dt>Scale</dt>' + scaleRow +
-        '<dt>Filament</dt><dd' + (fil ? '>' + esc(fil) + ' (no supports)' : ' class="soon">Estimate to come') + '</dd>' +
-        '<dt>STL</dt><dd class="soon">Coming to Thangs</dd>' +
-        '<dt>Painted</dt><dd class="soon">Coming to Etsy</dd>' +
-      '</dl></article>';
+      (cap ? '<p class="cap">' + esc(cap) + '</p>' : '') +
+      '</article>';
   }).join('');
   if (code === 'GW') html += '<div class="item next"><span class="mono" style="color:var(--rust)"></span><h3>Whatever comes off the printer next</h3><p>New builds land here as they\'re finished.</p></div>';
   el.innerHTML = html;
@@ -671,9 +760,9 @@ function renderGrid(el, list, code, scale) {
   });
   revealWhenReady(el);
 }
-renderGrid(document.getElementById('grid-main'), CATALOG, 'GW', '¼″');
-renderGrid(document.getElementById('grid-halloween'), HALLOWEEN, 'HV', '⅛″');
-renderGrid(document.getElementById('grid-pirate'), PIRATE, 'PS', '¼″');
+renderGrid(document.getElementById('grid-main'), CATALOG, 'GW');
+renderGrid(document.getElementById('grid-halloween'), HALLOWEEN, 'HV');
+renderGrid(document.getElementById('grid-pirate'), PIRATE, 'PS');
 
 /* hero treeline, drawn once with a fixed seed so it never changes */
 (function() {
@@ -697,7 +786,7 @@ renderGrid(document.getElementById('grid-pirate'), PIRATE, 'PS', '¼″');
 
 function shareSite() {
   var url = 'https://gnomewright.com/', btn = document.getElementById('share-btn');
-  if (navigator.share) { navigator.share({ title: 'Gnomewright', text: 'Hand painted tabletop terrain, designed and finished by one gnome.', url: url }).catch(function(){}); return; }
+  if (navigator.share) { navigator.share({ title: 'Gnomewright', text: 'Original tabletop terrain, designed and printed by one gnome.', url: url }).catch(function(){}); return; }
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(url).then(function() {
       var old = btn.textContent; btn.textContent = 'Link copied'; setTimeout(function(){ btn.textContent = old; }, 2200);
@@ -707,13 +796,19 @@ function shareSite() {
   window.prompt('Copy this link', url);
 }
 
-function sendConRecommendation() {
-  var nameField = document.getElementById('con-name'), status = document.getElementById('con-status');
-  var name = nameField.value.trim(), details = document.getElementById('con-details').value.trim();
-  if (!name) { status.style.display = 'block'; nameField.focus(); return; }
+function sendConRecommendation(e) {
+  if (e && e.preventDefault) e.preventDefault();
+  var val = function(id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
+  var nameField = document.getElementById('con-name'), status = document.getElementById('con-status'), sent = document.getElementById('con-sent');
+  var name = val('con-name');
+  sent.style.display = 'none';
+  if (!name) { status.style.display = 'block'; nameField.focus(); return false; }
   status.style.display = 'none';
-  window.location.href = 'mailto:gnomewright.contact@gmail.com?subject=' + encodeURIComponent('Convention recommendation: ' + name) +
-    '&body=' + encodeURIComponent('Convention: ' + name + '\n\nDetails: ' + details);
+  var body = 'Convention: ' + name + '\nCity and state: ' + val('con-city') + '\nDates: ' + val('con-dates') +
+    '\nWebsite or vendor info: ' + val('con-link') + '\n\nWhy it fits: ' + val('con-details') + '\n\nFrom: ' + val('con-from');
+  sent.style.display = 'block';
+  window.location.href = 'mailto:gnomewright.contact@gmail.com?subject=' + encodeURIComponent('Convention recommendation: ' + name) + '&body=' + encodeURIComponent(body);
+  return false;
 }
 </script>
 </body>
